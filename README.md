@@ -2,9 +2,11 @@
 
 ## Project Overview
 
-This repository was created as part of UFCD 10789 – Software Development Methodologies.
+A responsive personal portfolio website presenting Catarina Carvalho's work as a multimedia designer, with a focus on motion graphics and video editing.
 
-The project consists of a responsive personal portfolio website presenting Catarina Carvalho's work as a multimedia designer, with a focus on motion graphics and video editing. GitHub is used for version control and project organization throughout development.
+Originally developed as part of UFCD 10789 – Software Development Methodologies.
+
+**Live website:** [catarinac6.github.io](https://catarinac6.github.io/)
 
 ## Preview
 
@@ -73,7 +75,7 @@ No installation or build process is required to open the website directly in a b
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/CatarinaC6/personal-landing-page.git Portfolio
+   git clone https://github.com/CatarinaC6/catarinac6.github.io.git Portfolio
    ```
 
 2. Enter the project folder:
@@ -97,7 +99,7 @@ An internet connection is required to load Bootstrap and the Jost font from thei
 1. Upload the project files to the GitHub repository, with `index.html` in the repository root.
 2. Open **Settings** > **Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the branch containing the project and the `/(root)` folder.
+4. Select the `main` branch and the `/ (root)` folder.
 5. Save the settings and wait for the deployment to complete.
 
 ## Project Status
